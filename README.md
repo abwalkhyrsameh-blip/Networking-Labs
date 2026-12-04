@@ -1,45 +1,46 @@
-# Lab 01 – Basic LAN Configuration
+# 🌐 Networking Labs
 
-## Overview
-This lab demonstrates a basic Local Area Network (LAN) using a Cisco Catalyst 2960 switch and four PCs.
+A collection of practical networking labs using Cisco Packet Tracer.
 
-## Network Topology
-- 1 × Cisco 2960-24TT Switch
-- 4 × PCs
-- Star Topology
+## 👨‍💻 About Me
 
-## IP Addressing
-| Device | IPv4 Address | Subnet Mask |
-|---|---|---|
-| PC3 | 192.168.1.2 | 255.255.255.0 |
-| PC5 | 192.168.1.4 | 255.255.255.0 |
+**Sameh Abo Elkhair**  
+Computer Networks Student | IT Enthusiast 🇪🇬
 
-## Configuration
-- Static IPv4 addressing
-- Ethernet connectivity through a central switch
-- No default gateway required for communication within the same subnet
+Interested in Networking, IT Infrastructure, and Cybersecurity.
 
-## Connectivity Testing
+## 🛠️ Tools & Technologies
 
-The following test was performed:
-
-```bash
-ping 192.168.1.4
-```
-
-**Result:** Successful connectivity confirmed between the tested PCs.
-
-## Technologies
 - Cisco Packet Tracer
-- Ethernet
-- IPv4
-- LAN Switching
+- Cisco Routers & Switches
+- IPv4 & Subnetting
+- VLAN & Inter-VLAN Routing
+- Static Routing & DHCP
+- WAN & Network Security
 
-## Project File
-`Lab-01-Basic-LAN.pkt`
+## 📚 Practical Labs
 
-## Learning Objectives
-- Understand Star Topology
-- Configure static IPv4 addresses
-- Understand subnet masks
-- Test connectivity using ICMP Ping
+| Lab | Description |
+|---|---|
+| 01 | Basic LAN Configuration |
+| 02 | Routing Between Two LANs |
+| 03 | DHCP Configuration |
+| 04 | WAN Serial & Static Routing |
+| 05 | Router-on-a-Stick (Inter-VLAN Routing) |
+| 06 | Cisco ASA Firewall |
+
+## 🎯 Goals
+
+- Practice network configuration and troubleshooting.
+- Improve routing and switching skills.
+- Explore network security.
+- Build practical IT projects.
+
+## 🤝 Connect With Me
+
+- [GitHub](https://github.com/abwalkhyrsameh-blip)
+- [LinkedIn](https://www.linkedin.com/in/sameh-abo-elkhair-a973a1362/)
+
+---
+
+*Learning by doing, improving every day.* 🚀
